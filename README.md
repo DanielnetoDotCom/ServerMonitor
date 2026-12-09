@@ -1,10 +1,25 @@
 # ServerMonitor
-PHP Script to show the server status Memory, CPU and Disk usage in real time
 
-This script was maded for linux only.
+A small PHP utility that displays Linux CPU, memory, disk and temperature information in a browser, with JSON endpoints for integration.
 
-Just download the script, put it in your apache folder and enjou the show.
+**Project status:** legacy utility. The repository's last source update was in January 2018; it is retained as an example of earlier work.
 
-Also pretty easy to use it with another applications, just call the *.json.php files to get the usage of your server.  
+## What is included
 
-Check out our the <a href="http://monitor.youphptube.com/">demo page</a>
+- [Browser dashboard](index.php)
+- [CPU usage](cpu.json.php)
+- [Memory usage](memory.json.php)
+- [Disk usage](disk.json.php)
+- [Temperature](temperature.json.php)
+- [PHP implementation](ServerMonitor.php)
+
+## Running it
+
+Use a Linux environment with PHP and a PHP-capable web server. Place the project in a local test web root and open `index.php`. The JSON endpoints can also be consumed by another application. Availability of individual metrics depends on the host.
+
+The former demo is no longer maintained. For current projects, see [Daniel Neto's profile](https://github.com/DanielnetoDotCom), [AVideo](https://github.com/WWBN/AVideo) and [Local Encoder](https://github.com/YPT-ME/Local-Encoder).
+
+## License
+
+[MIT](LICENSE).
+
